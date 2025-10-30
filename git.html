@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project Collaboration Page</title>
+    <style>
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        margin: 20px;
+        padding: 0;
+        background-color: #f4f7f6;
+        color: #333;
+      }
+      .container {
+        max-width: 800px;
+        margin: 50px auto;
+        background: #ffffff;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      }
+      h1 {
+        color: #4caf50; /* Green header for the main project */
+        text-align: center;
+        border-bottom: 3px solid #4caf50;
+        padding-bottom: 10px;
+        margin-bottom: 30px;
+      }
+      .owner-section {
+        background-color: #e8f5e9; /* Light green background */
+        padding: 20px;
+        border-radius: 8px;
+        margin-bottom: 40px;
+        border-left: 5px solid #4caf50;
+      }
+      .owner-section h2 {
+        color: #388e3c; /* Darker green for subtitle */
+        margin-top: 0;
+      }
+      .contributors-section {
+        padding: 20px 0;
+      }
+      .contributors-section h2 {
+        color: #2196f3; /* Blue header for contributors */
+        border-bottom: 2px solid #2196f3;
+        padding-bottom: 5px;
+        margin-bottom: 15px;
+      }
+      .contributor-list {
+        list-style-type: none;
+        padding: 0;
+      }
+      .contributor-list li {
+        background-color: #f0f8ff; /* Very light blue for list items */
+        padding: 10px 15px;
+        margin-bottom: 8px;
+        border-radius: 5px;
+        border: 1px solid #bbdefb;
+        font-size: 1.1em;
+        transition: background-color 0.3s;
+      }
+      .contributor-list li:hover {
+        background-color: #e3f2fd;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>✨ Collaborative Project Roster</h1>
+
+      <div class="owner-section">
+        <h2>👤 Project Owner</h2>
+        <p>I started this project, and I am managing the main repository.</p>
+
+        <p style="font-size: 1.5em; font-weight: bold; color: #000">
+          **[Your Name Here]**
+        </p>
+      </div>
+
+      <hr />
+
+      <div class="contributors-section">
+        <h2>🤝 Project Contributors</h2>
+        <p>
+          These awesome people have submitted code, documentation, or
+          suggestions to help improve the project!
+        </p>
+
+        <ul class="contributor-list">
+          <li>
+            **INSTRUCTIONS:** Copy one of the lines below and replace the
+            placeholder name with your own!
+          </li>
+
+          <li>Jane Doe (Initial documentation)</li>
+          <li>John Smith (Bug fix in file X)</li>
+        </ul>
+      </div>
+    </div>
+  </body>
+</html>
